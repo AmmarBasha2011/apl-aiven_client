@@ -1,20 +1,20 @@
 {
-  "name": "aiven_client",
-  "package": "aiven-client",
-  "version": "1.0.0",
-  "title": "مكتبة aiven_client — مكتبة aiven للغة APL للغة APL",
-  "description": "مكتبة aiven للغة APL. كلمات عربية للغة APL تلف حزمة aiven.",
-  "entry": "aiven_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiven-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiven_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiven_client"
+ "name": "aiven_client",
+ "package": "aiven-client",
+ "version": "1.0.0",
+ "title": "مكتبة aiven_client للغة APL",
+ "description": "مكتبة aiven للغة APL. كلمات عربية للغة APL تلف حزمة aiven.",
+ "entry": "aiven_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiven-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiven_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiven_client"
 }
